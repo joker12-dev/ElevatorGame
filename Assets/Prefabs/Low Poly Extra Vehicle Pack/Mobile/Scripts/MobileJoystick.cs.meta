@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: bdd99423cc57b4f4d89b4838b0a95097
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 271228
+  packageName: Stylized Vehicles-Extra Pack
+  packageVersion: 2.82
+  assetPath: Assets/Low Poly Extra Vehicle Pack/Mobile/Scripts/MobileJoystick.cs
+  uploadId: 771549

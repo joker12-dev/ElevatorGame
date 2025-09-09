@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 4f17bf8ebc98744418190d654994fc57
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 271228
+  packageName: Stylized Vehicles-Extra Pack
+  packageVersion: 2.82
+  assetPath: Assets/Low Poly Extra Vehicle Pack/Mobile/Scripts/CarControllerMobile.cs
+  uploadId: 771549
